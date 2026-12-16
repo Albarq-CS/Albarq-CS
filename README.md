@@ -63,7 +63,7 @@ My technical interests and ongoing learning focus on:
 
 - **LinkedIn:** [albarq-alfutaihi](https://www.linkedin.com/in/albarq-alftaihi/)
 - **GitHub:** [Albarq-CS](https://github.com/Albarq-CS)
-- **Portfolio:** [Portfolio Repository](https://albarq-cs.github.io/portfolio/)
+- **Portfolio:** [Portfolio](https://albarq-cs.github.io/portfolio/)
 
 ---
 
