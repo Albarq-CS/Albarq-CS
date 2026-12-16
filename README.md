@@ -1,90 +1,111 @@
 # Hi, I'm Albarq 👋
 
-**Computer Science Graduate | Software Developer | Data Analytics**
+**Software Developer | Backend Development | Database-Driven Systems | Data Analytics**
 
-I build practical software solutions, backend applications, desktop tools, and data-driven systems. I enjoy turning business requirements into organized, reliable applications and using data to support better decisions.
+Computer Science graduate interested in building practical software solutions, backend applications, desktop tools, and data-driven systems. I focus on developing applications that solve real-world problems through clean code, structured databases, and reliable workflows.
 
 ---
 
 ## About Me
 
-- 🎓 Computer Science graduate.
-- 💻 Interested in backend development, software engineering, and database-driven applications.
-- 📊 Interested in data analysis, business intelligence, and data visualization.
-- 🛠️ Experience building web applications and desktop management tools.
-- 🔗 Interested in ERP systems, system integration, and workflow automation.
-- 📚 Continuously developing my skills through practical projects.
+- 🎓 Computer Science graduate with a strong interest in software development and information systems.
+- 💻 Build backend web applications and desktop management tools.
+- 🗄️ Work with relational databases and database-driven application design.
+- 📊 Apply Python and Power BI to analyze business data and create meaningful reports.
+- 🔗 Interested in ERP systems, API integrations, and workflow automation.
+- 🚀 Continuously learning and improving through practical projects.
 
 ---
 
-## Featured Projects
+## Selected Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [Salla E-Commerce Sales & Data Analysis](https://github.com/Albarq-CS/salla-orders-analysis) | An end-to-end data analytics project using e-commerce order exports. Analyzed three months of sales data, order statuses, monthly performance, and top-selling products. Developed Python analysis scripts and Power BI dashboards for business reporting and decision-making. | Python, Pandas, Excel, Power BI |
-| [Barq Tasks](https://github.com/Albarq-CS/barq-Tasks) | A desktop task management application for organizing store-related tasks, tracking progress, managing responsibilities, and exporting Excel reports. Includes an Arabic interface, dark mode, and multi-store support. | Python, Desktop Development, Excel |
-| [E-Market](https://github.com/Albarq-CS/E-Market) | A Django-based e-commerce application for managing products, categories, and suppliers, with image uploads, search, and filtering functionality. | Python, Django, SQL |
-| [Mosque Data Manager](https://github.com/Albarq-CS/mosque) | A Python desktop application for managing mosque-related data, with SQLite storage, approximate name matching, and map visualization. | Python, SQLite, Folium |
-| [GPMS Showcase](https://github.com/Albarq-CS/GPMS) | A web-based project showcase featuring an organized interface and right-to-left presentation. | HTML, CSS, JavaScript |
-| [Library Management System](https://github.com/Albarq-CS/MyRepo) | A desktop library management application built with Java Swing and JDBC, using Microsoft Access for data storage. | Java, Swing, JDBC, MS Access |
+### 1. Salla E-Commerce Sales & Data Analysis
+**[View Repository](https://github.com/Albarq-CS/salla-orders-analysis)**
+
+An end-to-end data analytics project based on e-commerce order data. The project covers data preparation, sales analysis, order status analysis, monthly performance, and top-selling products. Includes Python analysis scripts and Power BI dashboards to support business reporting and decision-making.
+
+**Technologies:** Python, Pandas, Microsoft Excel, Power BI
+
+### 2. Barq Tasks – Desktop Task Management
+**[View Repository](https://github.com/Albarq-CS/barq-Tasks)**
+
+A desktop application designed to organize tasks and manage daily work across multiple stores. Includes task tracking, progress management, store switching, Arabic interface, dark mode, Excel reporting, and portable data backup.
+
+**Technologies:** Python, Desktop Application Development, Excel
+
+### 3. E-Market – E-Commerce Application
+**[View Repository](https://github.com/Albarq-CS/E-Market)**
+
+A Django-based web application for managing an e-commerce catalog, including products, categories, and suppliers. Features image uploads, product search, and filtering.
+
+**Technologies:** Python, Django, SQL, HTML, CSS
+
+### 4. Mosque Data Manager
+**[View Repository](https://github.com/Albarq-CS/mosque)**
+
+A Python desktop application for managing mosque-related data, featuring SQLite database storage, approximate name matching, and geographical visualization using interactive maps.
+
+**Technologies:** Python, SQLite, Folium
+
+### 5. GPMS – Project Showcase
+**[View Repository](https://github.com/Albarq-CS/GPMS)**
+
+A web-based project showcase with an organized interface and right-to-left (RTL) presentation, demonstrating frontend development and interface structuring.
+
+**Technologies:** HTML, CSS, JavaScript
+
+### 6. Library Management System
+**[View Repository](https://github.com/Albarq-CS/MyRepo)**
+
+A desktop library management application built with Java Swing and JDBC, using Microsoft Access as its database.
+
+**Technologies:** Java, Swing, JDBC, Microsoft Access
 
 ---
 
-## Technical Skills
+## Technical Toolkit
 
-### Programming Languages
-- Python
-- PHP
-- JavaScript
-- Java
-- SQL
+**Programming Languages**
+- Python, PHP, JavaScript, Java, SQL
 
-### Frameworks & Web Development
-- Laravel
-- Django
-- HTML5
-- CSS3
-- Bootstrap
-- Tailwind CSS
-- Blade
+**Backend & Web Development**
+- Laravel, Django
+- REST API Concepts
+- HTML5, CSS3, Bootstrap
+- Blade, Tailwind CSS
 
-### Databases & Data Management
-- MySQL
-- SQLite
-- Microsoft Access
+**Databases & Data Management**
+- MySQL, SQLite, Microsoft Access
 - Relational Database Design
-- Django ORM
-- Laravel Eloquent
-- JDBC
+- Django ORM, Laravel Eloquent, JDBC
 
-### Data Analysis & Visualization
+**Data Analysis & Visualization**
 - Python (Pandas, NumPy)
 - Microsoft Excel
 - Power BI
 - Matplotlib
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Business Reporting
-- Data Visualization
+- Data Cleaning & Exploratory Data Analysis (EDA)
+- Business Reporting & Data Visualization
 
-### Tools & Technologies
+**Tools & Development Environment**
 - Git & GitHub
 - Visual Studio Code
 - Docker (Fundamentals)
 - GitHub Actions (Fundamentals)
-- REST API Concepts
 
 ---
 
-## Areas of Interest
+## Engineering Direction
 
-- Backend & Full-Stack Development
-- Database Design and Management
-- ERP Systems and Business Applications
-- API Development and System Integration
-- Data Analytics and Business Intelligence
-- Workflow Automation
-- Software Engineering and Application Development
+My current technical interests and learning goals include:
+
+- **Backend Development:** Building maintainable applications using Laravel, Django, and modern backend practices.
+- **Database Engineering:** Designing relational databases, improving data organization, and managing application data.
+- **ERP & Business Systems:** Understanding business processes and connecting applications with ERP platforms.
+- **API & System Integration:** Working with APIs to connect different platforms and automate data exchange.
+- **Data Analytics:** Turning operational and sales data into useful insights through Python, Excel, and Power BI.
+- **Workflow Automation:** Exploring tools such as n8n and AI-powered solutions to improve business processes.
+- **Software Engineering:** Improving application architecture, security, testing, and deployment practices.
 
 ---
 
@@ -96,12 +117,12 @@ I build practical software solutions, backend applications, desktop tools, and d
 
 ---
 
-## Connect With Me
+## Connect
 
-- **LinkedIn:** [linkedin.com/in/albarq-alfutaihi](https://www.linkedin.com/in/albarq-alfutaihi)
-- **GitHub:** [github.com/Albarq-CS](https://github.com/Albarq-CS)
-- **Portfolio:** [github.com/Albarq-CS/portfolio](https://github.com/Albarq-CS/portfolio)
+- **LinkedIn:** [albarq-alfutaihi](https://www.linkedin.com/in/albarq-alfutaihi)
+- **GitHub:** [Albarq-CS](https://github.com/Albarq-CS)
+- **Portfolio:** [Portfolio Repository](https://github.com/Albarq-CS/portfolio)
 
 ---
 
-*Always learning, building, and improving.* 🚀
+*Building practical solutions, learning continuously, and growing through real-world projects.* 🚀
