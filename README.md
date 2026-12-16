@@ -30,58 +30,18 @@ Computer Science graduate focused on building practical software solutions, back
 
 ---
 
-## Technical Toolkit
+## Technical Skills & Tools
 
-### Programming Languages
-
-| Language | Focus |
+| Category | Technologies & Skills |
 |---|---|
-| Python | Application Development, Data Analysis |
-| PHP | Backend Development |
-| JavaScript | Web Development |
-| Java | Object-Oriented Programming, Desktop Applications |
-| SQL | Database Queries and Data Management |
-
-### Frameworks & Web Technologies
-
-| Technology | Focus |
-|---|---|
-| Laravel | Backend Web Development |
-| Django | Backend Web Development |
-| HTML5 & CSS3 | Web Structure and Styling |
-| Bootstrap | Responsive UI Development |
-| Tailwind CSS | Utility-First Styling |
-| Blade | Laravel Templating |
-
-### Databases & Data Management
-
-| Technology | Focus |
-|---|---|
-| MySQL | Relational Database Management |
-| SQLite | Lightweight Database Applications |
-| Microsoft Access | Database Management |
-| Django ORM | Database Operations |
-| Laravel Eloquent | ORM and Data Management |
-| JDBC | Java Database Connectivity |
-
-### Data Analysis & Visualization
-
-| Tool / Library | Focus |
-|---|---|
-| Python | Data Processing and Analysis |
-| Pandas & NumPy | Data Manipulation and Numerical Analysis |
-| Microsoft Excel | Data Analysis and Reporting |
-| Power BI | Interactive Dashboards and Business Intelligence |
-| Matplotlib | Data Visualization |
-
-### Development Tools
-
-| Tool | Focus |
-|---|---|
-| Git & GitHub | Version Control and Collaboration |
-| Visual Studio Code | Development Environment |
-| Docker | Containerization Fundamentals |
-| GitHub Actions | CI/CD Fundamentals |
+| **Programming Languages** | Python, PHP, JavaScript, Java, SQL |
+| **Backend & Frameworks** | Laravel, Django |
+| **Frontend & Web Technologies** | HTML5, CSS3, Bootstrap, Tailwind CSS, Blade |
+| **Databases & ORM** | MySQL, SQLite, Microsoft Access, Django ORM, Laravel Eloquent, JDBC |
+| **Data Analysis & Visualization** | Pandas, NumPy, Microsoft Excel, Power BI, Matplotlib, Data Cleaning, Exploratory Data Analysis (EDA), Business Reporting |
+| **Development Tools** | Git, GitHub, Visual Studio Code |
+| **DevOps Fundamentals** | Docker, GitHub Actions |
+| **Technical Interests** | ERP Systems, REST APIs, System Integration, Workflow Automation, n8n, AI-powered Solutions |
 
 ---
 
@@ -96,14 +56,6 @@ My technical interests and ongoing learning focus on:
 - **Data Analytics:** Transforming business data into actionable insights using Python, Excel, and Power BI.
 - **Workflow Automation:** Exploring n8n and AI-powered automation solutions.
 - **Software Engineering:** Improving application architecture, security, testing, and deployment practices.
-
----
-
-## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Albarq-CS&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Albarq-CS&layout=compact&hide_border=true&theme=default)
 
 ---
 
