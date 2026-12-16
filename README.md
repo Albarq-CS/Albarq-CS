@@ -1,6 +1,6 @@
-# Hi, I'm Albarq 👋
+# Hi, I'm Albarq ⚡
 
-**Software Developer · Backend Development · Database-Driven Systems · Data Analytics**
+**Software Developer · Backend Development  · Data Analytics**
 
 Computer Science graduate focused on building practical software solutions, backend applications, desktop tools, and data-driven systems. Interested in connecting software development with business operations through structured databases, system integrations, and analytics.
 
