@@ -1,110 +1,100 @@
 # Hi, I'm Albarq 👋
 
-**Software Developer | Backend Development | Database-Driven Systems | Data Analytics**
+**Software Developer · Backend Development · Database-Driven Systems · Data Analytics**
 
-Computer Science graduate interested in building practical software solutions, backend applications, desktop tools, and data-driven systems. I focus on developing applications that solve real-world problems through clean code, structured databases, and reliable workflows.
+Computer Science graduate focused on building practical software solutions, backend applications, desktop tools, and data-driven systems. Interested in connecting software development with business operations through structured databases, system integrations, and analytics.
 
 ---
 
 ## About Me
 
-- 🎓 Computer Science graduate with a strong interest in software development and information systems.
-- 💻 Build backend web applications and desktop management tools.
-- 🗄️ Work with relational databases and database-driven application design.
-- 📊 Apply Python and Power BI to analyze business data and create meaningful reports.
-- 🔗 Interested in ERP systems, API integrations, and workflow automation.
-- 🚀 Continuously learning and improving through practical projects.
+- Computer Science graduate with a background in software development and information systems.
+- Interested in backend web development, database-driven applications, and desktop software.
+- Build practical applications that address real-world business and operational needs.
+- Work with Python and Power BI to analyze business data and develop reports.
+- Interested in ERP systems, API integrations, and workflow automation.
+- Continuously expanding technical skills through hands-on projects.
 
 ---
 
 ## Selected Projects
 
-### 1. Salla E-Commerce Sales & Data Analysis
-**[View Repository](https://github.com/Albarq-CS/salla-orders-analysis)**
-
-An end-to-end data analytics project based on e-commerce order data. The project covers data preparation, sales analysis, order status analysis, monthly performance, and top-selling products. Includes Python analysis scripts and Power BI dashboards to support business reporting and decision-making.
-
-**Technologies:** Python, Pandas, Microsoft Excel, Power BI
-
-### 2. Barq Tasks – Desktop Task Management
-**[View Repository](https://github.com/Albarq-CS/barq-Tasks)**
-
-A desktop application designed to organize tasks and manage daily work across multiple stores. Includes task tracking, progress management, store switching, Arabic interface, dark mode, Excel reporting, and portable data backup.
-
-**Technologies:** Python, Desktop Application Development, Excel
-
-### 3. E-Market – E-Commerce Application
-**[View Repository](https://github.com/Albarq-CS/E-Market)**
-
-A Django-based web application for managing an e-commerce catalog, including products, categories, and suppliers. Features image uploads, product search, and filtering.
-
-**Technologies:** Python, Django, SQL, HTML, CSS
-
-### 4. Mosque Data Manager
-**[View Repository](https://github.com/Albarq-CS/mosque)**
-
-A Python desktop application for managing mosque-related data, featuring SQLite database storage, approximate name matching, and geographical visualization using interactive maps.
-
-**Technologies:** Python, SQLite, Folium
-
-### 5. GPMS – Project Showcase
-**[View Repository](https://github.com/Albarq-CS/GPMS)**
-
-A web-based project showcase with an organized interface and right-to-left (RTL) presentation, demonstrating frontend development and interface structuring.
-
-**Technologies:** HTML, CSS, JavaScript
-
-### 6. Library Management System
-**[View Repository](https://github.com/Albarq-CS/MyRepo)**
-
-A desktop library management application built with Java Swing and JDBC, using Microsoft Access as its database.
-
-**Technologies:** Java, Swing, JDBC, Microsoft Access
+| Project | Description | Technologies |
+|---|---|---|
+| [Salla E-Commerce Sales & Data Analysis](https://github.com/Albarq-CS/salla-orders-analysis) | An end-to-end analytics project using e-commerce order exports. Covers data preparation, three-month sales analysis, order statuses, monthly performance, and top-selling products. Includes Python analysis scripts and Power BI dashboards. | Python, Pandas, Excel, Power BI |
+| [Barq Tasks](https://github.com/Albarq-CS/barq-Tasks) | A desktop task management application for organizing work across multiple stores, tracking progress, managing responsibilities, exporting Excel reports, and maintaining portable backups. | Python, Desktop Development, Excel |
+| [E-Market](https://github.com/Albarq-CS/E-Market) | A Django-based e-commerce application for managing products, categories, and suppliers, with image uploads, search, and filtering. | Python, Django, SQL |
+| [Mosque Data Manager](https://github.com/Albarq-CS/mosque) | A Python desktop application for managing mosque-related data, with SQLite storage, approximate name matching, and interactive map visualization. | Python, SQLite, Folium |
+| [GPMS Showcase](https://github.com/Albarq-CS/GPMS) | A web-based project showcase with an organized interface and right-to-left (RTL) presentation. | HTML, CSS, JavaScript |
+| [Library Management System](https://github.com/Albarq-CS/MyRepo) | A desktop library management application built using Java Swing and JDBC, with Microsoft Access as the database. | Java, Swing, JDBC, MS Access |
 
 ---
 
 ## Technical Toolkit
 
-**Programming Languages**
-- Python, PHP, JavaScript, Java, SQL
+### Programming Languages
 
-**Backend & Web Development**
-- Laravel, Django
-- REST API Concepts
-- HTML5, CSS3, Bootstrap
-- Blade, Tailwind CSS
+| Language | Focus |
+|---|---|
+| Python | Application Development, Data Analysis |
+| PHP | Backend Development |
+| JavaScript | Web Development |
+| Java | Object-Oriented Programming, Desktop Applications |
+| SQL | Database Queries and Data Management |
 
-**Databases & Data Management**
-- MySQL, SQLite, Microsoft Access
-- Relational Database Design
-- Django ORM, Laravel Eloquent, JDBC
+### Frameworks & Web Technologies
 
-**Data Analysis & Visualization**
-- Python (Pandas, NumPy)
-- Microsoft Excel
-- Power BI
-- Matplotlib
-- Data Cleaning & Exploratory Data Analysis (EDA)
-- Business Reporting & Data Visualization
+| Technology | Focus |
+|---|---|
+| Laravel | Backend Web Development |
+| Django | Backend Web Development |
+| HTML5 & CSS3 | Web Structure and Styling |
+| Bootstrap | Responsive UI Development |
+| Tailwind CSS | Utility-First Styling |
+| Blade | Laravel Templating |
 
-**Tools & Development Environment**
-- Git & GitHub
-- Visual Studio Code
-- Docker (Fundamentals)
-- GitHub Actions (Fundamentals)
+### Databases & Data Management
+
+| Technology | Focus |
+|---|---|
+| MySQL | Relational Database Management |
+| SQLite | Lightweight Database Applications |
+| Microsoft Access | Database Management |
+| Django ORM | Database Operations |
+| Laravel Eloquent | ORM and Data Management |
+| JDBC | Java Database Connectivity |
+
+### Data Analysis & Visualization
+
+| Tool / Library | Focus |
+|---|---|
+| Python | Data Processing and Analysis |
+| Pandas & NumPy | Data Manipulation and Numerical Analysis |
+| Microsoft Excel | Data Analysis and Reporting |
+| Power BI | Interactive Dashboards and Business Intelligence |
+| Matplotlib | Data Visualization |
+
+### Development Tools
+
+| Tool | Focus |
+|---|---|
+| Git & GitHub | Version Control and Collaboration |
+| Visual Studio Code | Development Environment |
+| Docker | Containerization Fundamentals |
+| GitHub Actions | CI/CD Fundamentals |
 
 ---
 
 ## Engineering Direction
 
-My current technical interests and learning goals include:
+My technical interests and ongoing learning focus on:
 
-- **Backend Development:** Building maintainable applications using Laravel, Django, and modern backend practices.
-- **Database Engineering:** Designing relational databases, improving data organization, and managing application data.
-- **ERP & Business Systems:** Understanding business processes and connecting applications with ERP platforms.
-- **API & System Integration:** Working with APIs to connect different platforms and automate data exchange.
-- **Data Analytics:** Turning operational and sales data into useful insights through Python, Excel, and Power BI.
-- **Workflow Automation:** Exploring tools such as n8n and AI-powered solutions to improve business processes.
+- **Backend Development:** Building maintainable applications using Laravel and Django.
+- **Database Engineering:** Designing relational databases and managing application data.
+- **ERP & Business Systems:** Understanding business processes and enterprise system integrations.
+- **API Integration:** Connecting applications and platforms through APIs.
+- **Data Analytics:** Transforming business data into actionable insights using Python, Excel, and Power BI.
+- **Workflow Automation:** Exploring n8n and AI-powered automation solutions.
 - **Software Engineering:** Improving application architecture, security, testing, and deployment practices.
 
 ---
